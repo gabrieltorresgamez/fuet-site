@@ -7,7 +7,7 @@ fuet.ch uses **Torres, Mediterranean Monograph**. The spec is the source of trut
 
 ## Vendored files
 
-`src/styles/torres/` holds `foundation.css`, `tokens.css` and the fonts, copied unchanged from TORRES. commit 349b889. Do not edit them here; change them upstream and copy again. Font licences are in `public/licenses/`. `public/favicon.svg` is the system's `fuet-mark.svg`.
+`src/styles/torres/` holds `foundation.css`, `tokens.css` and the fonts, copied unchanged from TORRES. commit dcae558. Do not edit them here; change them upstream and copy again. Font licences are in `public/licenses/`. `public/favicon.svg` is the system's `fuet-mark.svg`.
 
 ## Site layout (`src/styles/global.css`)
 
