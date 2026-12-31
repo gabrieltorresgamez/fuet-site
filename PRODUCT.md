@@ -44,14 +44,14 @@ A personal blog that asks nothing of the reader: no account, no newsletter promp
 ## Brand Commitments
 
 - Name: fuet.ch. Sister site: arc.fuet.ch; the two should look related.
-- Visual starting point is the Zapier-derived DESIGN.md in this repo: warm cream canvas, coffee ink, one orange accent (`#ff4f00`), 12 px radius, no pills.
-- Headings in Bricolage Grotesque Variable, self-hosted; body text in the system font stack. No Inter.
-- Theme switch with Light, Dark and Auto; Auto is the default. Dark uses arc.fuet.ch's coffee-brown values.
+- Design system: Torres, Mediterranean Monograph (see DESIGN.md): linen and Prussian Midnight, one Oxblood accent, square quote plates.
+- Source Serif 4 headings, Source Sans 3 body, Source Code Pro code, all self-hosted. No Inter.
+- Theme switch with Light, Dark and Auto; Auto is the default.
 
 ## Evidence on Hand
 
 - 15 published posts, 7 authors and 4 tags (Hackathon, Learning, Challenges and Mini-Challenges, Others) on the live Ghost site. They are not in this repo yet; the Ghost export and image copy are still to do.
-- The arc.fuet.ch repo (`gabrieltorresgamez/arc-guide`) for the privacy notice text, nginx config and dark theme values.
+- The arc.fuet.ch repo (`gabrieltorresgamez/arc-guide`) for the privacy notice text and nginx config.
 - No testimonials, reader numbers or analytics exist. Do not invent any.
 
 ## Product Principles
@@ -64,4 +64,4 @@ A personal blog that asks nothing of the reader: no account, no newsletter promp
 
 ## Accessibility & Inclusion
 
-WCAG 2.2 AA. Body text links must reach 4.5:1 contrast, so the orange accent is not used for body-size text on the cream canvas. Each post carries its own `lang`.
+WCAG 2.2 AA. Body text links must reach 4.5:1 contrast, in every theme. Each post carries its own `lang`.

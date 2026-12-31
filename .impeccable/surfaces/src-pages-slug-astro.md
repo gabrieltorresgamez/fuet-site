@@ -28,3 +28,5 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 Changed on 2026-11-11 at the user's request: the lists show each post's cover again ("the old startpage was cool because it still had images") and desktop uses more of the width (72 rem frame, 40 rem reading column, cover beside the title, contents list beside the text).
 
 Unresolved: privacy notice language (English for now); whether guest authors get a bio and photo.
+
+Superseded on 2026-12-31 (issue #1): colours, fonts and shapes above are replaced by Torres Mediterranean Monograph, see DESIGN.md.
